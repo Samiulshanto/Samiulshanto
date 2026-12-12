@@ -1,16 +1,16 @@
 <div align="center">
 
-# 👋 Hi, I'm Samiul Shanto
+# Hi, I'm Samiul Shanto
 
 **Desktop App Developer · Embedded & EEE Builder · Linux Tinkerer**
 
-[![PLC_OS_FOR_ESP32](https://img.shields.io/badge/Project-PLC__OS__FOR__ESP32-1f6feb?style=flat-square)](https://github.com/Samiulshanto/PLC_OS_FOR_ESP32)
-[![SirialX](https://img.shields.io/badge/Project-SirialX-2ea043?style=flat-square)](https://github.com/Samiulshanto/SirialX)
-[![TxEditor](https://img.shields.io/badge/Project-TxEditor-8957e5?style=flat-square)](https://github.com/Samiulshanto/TxEditor)
+[![PLC_OS_FOR_ESP32](https://img.shields.io/badge/Project-PLC__OS__FOR__ESP32-09090b?style=flat-square&labelColor=18181b)](https://github.com/Samiulshanto/PLC_OS_FOR_ESP32)
+[![SirialX](https://img.shields.io/badge/Project-SirialX-09090b?style=flat-square&labelColor=18181b)](https://github.com/Samiulshanto/SirialX)
+[![TxEditor](https://img.shields.io/badge/Project-TxEditor-09090b?style=flat-square&labelColor=18181b)](https://github.com/Samiulshanto/TxEditor)
 
 </div>
 
-> [!IMPORTANT]
+> [!NOTE]
 > **B.Sc. in EEE (Ongoing) · Diploma in Electronics (Kushtia PI, Bangladesh)** — bridging electrical engineering, raw silicon, industrial PLCs, and all kinds of Linux distros to build fast desktop apps, TUIs, and smart hardware.
 
 $$
@@ -21,19 +21,9 @@ $$
 
 ### ⚡ Full-Stack Hardware-to-Desktop Architecture
 
-```mermaid
-sequenceDiagram
-  autonumber
-  participant HW as Silicon & PCB
-  participant FW as Firmware & PLC
-  participant OS as Linux Kernel
-  participant UI as Desktop UI
-
-  HW->>FW: KiCad PCB · STM32 · ESP32 · LOGO! (GPIO / ADC)
-  FW->>OS: Rust · C/C++ · FreeRTOS · PLC_OS_FOR_ESP32
-  OS->>UI: All Distros · UART · MQTT · LoRaWAN
-  UI-->>HW: Python · PySide · Qt · Flutter (SirialX / TxEditor)
-```
+<p align="center">
+  <img src="./hardware-arch.svg" alt="Full-Stack Hardware-to-Desktop Architecture" width="100%" />
+</p>
 
 ---
 
@@ -53,8 +43,16 @@ sequenceDiagram
 ### 📊 Live Telemetry
 
 <p align="center">
-  <img height="155" src="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&theme=transparent&hide_border=true" alt="Samiul's GitHub Stats" />
-  <img height="155" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa&icon_color=e4e4e7" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b&icon_color=18181b" />
+    <img height="155" alt="Samiul's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&theme=transparent&hide_border=true" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b" />
+    <img height="155" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&theme=transparent&hide_border=true" />
+  </picture>
 </p>
 
 ---
@@ -64,11 +62,11 @@ sequenceDiagram
 <details>
 <summary>⚡ IC Pinout & Firmware Status</summary>
 
-```diff
-+ SYSTEM  : SAMIUL-SHANTO // B.SC. EEE · DIPLOMA IN ELECTRONICS
-+ KERNEL  : Linux (multi-distro)
-+ STATUS  : boring 🪴 — building desktop apps & embedded systems
-! UART    : md.samiul.hasan.shanto@gmail.com
+```text
+SYSTEM  : SAMIUL-SHANTO // B.SC. EEE · DIPLOMA IN ELECTRONICS
+KERNEL  : Linux (multi-distro)
+STATUS  : boring 🪴 — building desktop apps & embedded systems
+UART    : md.samiul.hasan.shanto@gmail.com
 ```
 
 | Pin | Signal | Assignment |
