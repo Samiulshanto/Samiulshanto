@@ -1,33 +1,111 @@
-👋 Hi, I'm **Samiul Shanto**
-I'm a desktop app developer & embedded systems builder — creator of [PLC_OS_FOR_ESP32](https://github.com/Samiulshanto/PLC_OS_FOR_ESP32), [SirialX](https://github.com/Samiulshanto/SirialX), and [TxEditor](https://github.com/Samiulshanto/TxEditor).
+<div align="center">
 
-I'm an ENT student at Kushtia PI, Bangladesh, passionate about crafting fast desktop applications, Linux-friendly tools, smart devices, and industrial controllers — from custom PCBs all the way up to the screen.
+# 👋 Hi, I'm Samiul Shanto
 
-> **`KiCad (PCB)`** ──► **`STM32 · ESP32 · PLC`** ──► **`Rust · C/C++ · RTOS`** ──► **`Python · Qt · Desktop UI`**
+**Desktop App Developer · Systems & Embedded Builder · Linux Tinkerer**
 
-### 🛠️ Tech I enjoy working with
-**Languages:** Python, Rust, C, C++, JavaScript, QML  
-**Desktop & UI:** PySide, PyQt, Tkinter, Electron.js, Flutter, TUI  
-**OS & Workflow:** Linux (all kinds of distros), Git, GitHub  
-**Embedded & IoT:** STM32, ESP32, Raspberry Pi, Arduino, FreeRTOS, MQTT, LoRaWAN  
-**PLC & Automation:** Siemens LOGO!, OpenPLC, Ladder Logic, Structured Text, FBD  
-**Hardware & CAD:** KiCad, FreeCAD  
-**Web & Database:** React.js, Node.js, Deno · SQLite, PostgreSQL  
+[![PLC_OS_FOR_ESP32](https://img.shields.io/badge/Project-PLC__OS__FOR__ESP32-1f6feb?style=flat-square)](https://github.com/Samiulshanto/PLC_OS_FOR_ESP32)
+[![SirialX](https://img.shields.io/badge/Project-SirialX-2ea043?style=flat-square)](https://github.com/Samiulshanto/SirialX)
+[![TxEditor](https://img.shields.io/badge/Project-TxEditor-8957e5?style=flat-square)](https://github.com/Samiulshanto/TxEditor)
+
+</div>
+
+> [!IMPORTANT]
+> **ENT student at Kushtia PI, Bangladesh** — bridging raw silicon, industrial PLCs, and all kinds of Linux distros to craft fast desktop apps, TUIs, and smart hardware.
+
+$$
+\text{Samiul}_{\text{system}} = \int_{\text{PCB}}^{\text{Desktop}} \left(\text{Rust} + \text{Python} + \text{Linux}\right)\, d\text{Silicon}
+$$
+
+---
+
+### ⚡ Full-Stack Hardware-to-Desktop Architecture
+
+```mermaid
+flowchart LR
+  subgraph HW ["Physical & Industrial"]
+    PCB["KiCad PCB & FreeCAD"] --> MCU["STM32 / ESP32 / RPi"]
+    PLC["Siemens LOGO! & OpenPLC"] --> MCU
+  end
+
+  subgraph SYS ["Systems & OS"]
+    MCU --> CORE["Rust / C / C++ / FreeRTOS"]
+    CORE --> LINUX["Linux - All Distros"]
+  end
+
+  subgraph UI ["Desktop & Userland"]
+    LINUX --> APP["Python / PySide / PyQt / Flutter / TUI"]
+    APP --> P1(["PLC_OS_FOR_ESP32"])
+    APP --> P2(["SirialX"])
+    APP --> P3(["TxEditor"])
+  end
+```
+
+---
+
+### ⌨️ Tech Switchboard
+
+| Layer | Stack |
+| :--- | :--- |
+| **Core Languages** | <kbd>Python</kbd> <kbd>Rust</kbd> <kbd>C</kbd> <kbd>C++</kbd> <kbd>JavaScript</kbd> <kbd>QML</kbd> |
+| **Desktop & UI** | <kbd>PySide</kbd> <kbd>PyQt</kbd> <kbd>Tkinter</kbd> <kbd>Electron.js</kbd> <kbd>Flutter</kbd> <kbd>TUI</kbd> |
+| **OS & Tooling** | <kbd>Linux (All Distros)</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>React.js</kbd> <kbd>Node.js</kbd> <kbd>Deno</kbd> |
+| **Embedded & IoT** | <kbd>STM32</kbd> <kbd>ESP32</kbd> <kbd>Raspberry Pi</kbd> <kbd>Arduino</kbd> <kbd>FreeRTOS</kbd> <kbd>MQTT</kbd> <kbd>LoRaWAN</kbd> |
+| **PLC & Hardware** | <kbd>Siemens LOGO!</kbd> <kbd>OpenPLC</kbd> <kbd>Ladder Logic</kbd> <kbd>Structured Text</kbd> <kbd>KiCad</kbd> <kbd>FreeCAD</kbd> |
+| **Data & Design** | <kbd>SQLite</kbd> <kbd>PostgreSQL</kbd> <kbd>Figma</kbd> <kbd>Illustrator</kbd> |
+
+---
 
 ### 📊 Live Telemetry
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Samiulshanto&show_icons=true&theme=transparent&hide_border=true" alt="Samiul's GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+
+<p align="center">
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Samiulshanto&show_icons=true&theme=transparent&hide_border=true" alt="Samiul's GitHub Stats" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
 
-<details>
-<summary>⚡ Pinout & Specs (click to probe)</summary>
+---
 
-| Pin | Signal | Value |
+### 🔌 Hardware Probes (Click to Expand)
+
+<details>
+<summary>⚡ IC Pinout & Firmware Status</summary>
+
+```diff
++ SYSTEM  : SAMIUL-SHANTO // REV ENT-KU-BD
++ KERNEL  : Linux (multi-distro)
++ STATUS  : boring 🪴 — building desktop apps & embedded systems
+! UART    : md.samiul.hasan.shanto@gmail.com
+```
+
+| Pin | Signal | Assignment |
 | :--- | :--- | :--- |
-| `LOC` | Origin | Kushtia PI, Bangladesh |
-| `SYS` | Daily Driver | Linux (all kinds of distros) |
-| `PWR` | Status | `boring 🪴` — always tinkering |
-| `TXD` | Email | `md.samiul.hasan.shanto@gmail.com` |
+| `VCC` | Focus | Desktop Software, Rust, Python, Embedded & PLC |
+| `GND` | Base | Kushtia PI, Bangladesh |
+| `TXD` | Contact | `md.samiul.hasan.shanto@gmail.com` |
+
+</details>
+
+<details>
+<summary>📍 Ping Lab Coordinates (Interactive GeoJSON Map)</summary>
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samiul Shanto",
+        "location": "Kushtia PI, Bangladesh",
+        "focus": "Desktop Apps, Linux, Embedded & PLC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [89.1194, 23.9028]
+      }
+    }
+  ]
+}
+```
 
 </details>
