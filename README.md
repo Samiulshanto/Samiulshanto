@@ -22,23 +22,17 @@ $$
 ### ⚡ Full-Stack Hardware-to-Desktop Architecture
 
 ```mermaid
-flowchart LR
-  subgraph HW ["Electrical & Hardware"]
-    PCB["KiCad PCB & FreeCAD"] --> MCU["STM32 / ESP32 / RPi"]
-    PLC["Siemens LOGO! & OpenPLC"] --> MCU
-  end
+sequenceDiagram
+  autonumber
+  participant HW as Silicon & PCB
+  participant FW as Firmware & PLC
+  participant OS as Linux Kernel
+  participant UI as Desktop UI
 
-  subgraph SYS ["Systems & OS"]
-    MCU --> CORE["Rust / C / C++ / FreeRTOS"]
-    CORE --> LINUX["Linux - All Distros"]
-  end
-
-  subgraph UI ["Desktop & Userland"]
-    LINUX --> APP["Python / PySide / PyQt / Flutter / TUI"]
-    APP --> P1(["PLC_OS_FOR_ESP32"])
-    APP --> P2(["SirialX"])
-    APP --> P3(["TxEditor"])
-  end
+  HW->>FW: KiCad PCB · STM32 · ESP32 · LOGO! (GPIO / ADC)
+  FW->>OS: Rust · C/C++ · FreeRTOS · PLC_OS_FOR_ESP32
+  OS->>UI: All Distros · UART · MQTT · LoRaWAN
+  UI-->>HW: Python · PySide · Qt · Flutter (SirialX / TxEditor)
 ```
 
 ---
