@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Samiul Shanto
 
-**Desktop App Developer · Systems & Embedded Builder · Linux Tinkerer**
+**Desktop App Developer · Embedded & EEE Builder · Linux Tinkerer**
 
 [![PLC_OS_FOR_ESP32](https://img.shields.io/badge/Project-PLC__OS__FOR__ESP32-1f6feb?style=flat-square)](https://github.com/Samiulshanto/PLC_OS_FOR_ESP32)
 [![SirialX](https://img.shields.io/badge/Project-SirialX-2ea043?style=flat-square)](https://github.com/Samiulshanto/SirialX)
@@ -11,7 +11,7 @@
 </div>
 
 > [!IMPORTANT]
-> **ENT student at Kushtia PI, Bangladesh** — bridging raw silicon, industrial PLCs, and all kinds of Linux distros to craft fast desktop apps, TUIs, and smart hardware.
+> **B.Sc. in EEE (Ongoing) · Diploma in Electronics (Kushtia PI, Bangladesh)** — bridging electrical engineering, raw silicon, industrial PLCs, and all kinds of Linux distros to build fast desktop apps, TUIs, and smart hardware.
 
 $$
 \text{Samiul}_{\text{system}} = \int_{\text{PCB}}^{\text{Desktop}} \left(\text{Rust} + \text{Python} + \text{Linux}\right)\, d\text{Silicon}
@@ -23,7 +23,7 @@ $$
 
 ```mermaid
 flowchart LR
-  subgraph HW ["Physical & Industrial"]
+  subgraph HW ["Electrical & Hardware"]
     PCB["KiCad PCB & FreeCAD"] --> MCU["STM32 / ESP32 / RPi"]
     PLC["Siemens LOGO! & OpenPLC"] --> MCU
   end
@@ -59,8 +59,8 @@ flowchart LR
 ### 📊 Live Telemetry
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Samiulshanto&show_icons=true&theme=transparent&hide_border=true" alt="Samiul's GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <img height="155" src="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&theme=transparent&hide_border=true" alt="Samiul's GitHub Stats" />
+  <img height="155" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
@@ -71,7 +71,7 @@ flowchart LR
 <summary>⚡ IC Pinout & Firmware Status</summary>
 
 ```diff
-+ SYSTEM  : SAMIUL-SHANTO // REV ENT-KU-BD
++ SYSTEM  : SAMIUL-SHANTO // B.SC. EEE · DIPLOMA IN ELECTRONICS
 + KERNEL  : Linux (multi-distro)
 + STATUS  : boring 🪴 — building desktop apps & embedded systems
 ! UART    : md.samiul.hasan.shanto@gmail.com
@@ -79,14 +79,15 @@ flowchart LR
 
 | Pin | Signal | Assignment |
 | :--- | :--- | :--- |
-| `VCC` | Focus | Desktop Software, Rust, Python, Embedded & PLC |
-| `GND` | Base | Kushtia PI, Bangladesh |
+| `EDU` | Academic | B.Sc. in EEE (Ongoing) · Diploma in Electronics (Kushtia PI) |
+| `VCC` | Focus | Desktop Apps, Rust, Python, Embedded, IoT & PLC |
+| `GND` | Origin | Bangladesh |
 | `TXD` | Contact | `md.samiul.hasan.shanto@gmail.com` |
 
 </details>
 
 <details>
-<summary>📍 Ping Lab Coordinates (Interactive GeoJSON Map)</summary>
+<summary>📍 Ping Origin Coordinates (Interactive GeoJSON Map)</summary>
 
 ```geojson
 {
@@ -96,7 +97,7 @@ flowchart LR
       "type": "Feature",
       "properties": {
         "name": "Samiul Shanto",
-        "location": "Kushtia PI, Bangladesh",
+        "education": "B.Sc. in EEE | Diploma in Electronics (Kushtia PI)",
         "focus": "Desktop Apps, Linux, Embedded & PLC"
       },
       "geometry": {
