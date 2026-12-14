@@ -40,23 +40,6 @@ $$
 
 ---
 
-### 📊 Live Telemetry
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa&icon_color=e4e4e7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b&icon_color=18181b" />
-    <img height="155" alt="Samiul's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Samiulshanto&show_icons=true&theme=transparent&hide_border=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&hide_border=true&bg_color=00000000&title_color=fafafa&text_color=a1a1aa" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&hide_border=true&bg_color=00000000&title_color=09090b&text_color=52525b" />
-    <img height="155" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Samiulshanto&layout=compact&theme=transparent&hide_border=true" />
-  </picture>
-</p>
-
----
-
 ### 🔌 Hardware Probes (Click to Expand)
 
 <details>
